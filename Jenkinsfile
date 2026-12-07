@@ -84,7 +84,7 @@ pipeline {
                     <p><b>Build URL:</b> <a href="${env.BUILD_URL}">${env.BUILD_URL}</a></p>
                 """,
                 mimeType: 'text/html',
-                to: 'harris.ahmad.010gmail.com',
+                to: 'harris.ahmad.010@gmail.com',
                 attachmentsPattern: 'reports/report.xml'
             )
         }
